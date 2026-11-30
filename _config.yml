@@ -14,12 +14,12 @@
 minimal_mistakes_skin    : "default" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
 
 # Site Settings
-locale                   : "en-US"
-title                    : "오지원 | Portfolio"
+locale                   : "ko-KR"
+title                    : "오지원 | Interface · Backend Developer"
 title_separator          : "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "JIWON"
-description              : "Portfolio."
+description              : "B2B 인터페이스·백엔드 개발자 오지원의 포트폴리오"
 url                      : "https://ozo303.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
