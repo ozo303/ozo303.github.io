@@ -1,5 +1,5 @@
 <article class="markdown-body">
-  <a href="http://okwangdori.github.io">
+  <a href="http://ozo303.github.io">
     <h1>☑️ portfolio</h1>
   </a>
 </article>
@@ -17,7 +17,7 @@
   </ul>
 </b>
 <h3>
-  <a href="http://okwangdori.github.io">
+  <a href="http://ozo303.github.io">
     Click And Go
   </a>  
 </h3>
