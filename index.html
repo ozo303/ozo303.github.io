@@ -6,10 +6,10 @@ layout: null
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>오지원 | Interface · Backend · AI Developer</title>
-<meta name="description" content="B2B 인터페이스·백엔드 개발자 오지원 — 기업 간 데이터 연동과 AI(LLM·RAG·Agent) 활용으로 업무를 바꾸는 8년차 개발자">
-<meta property="og:title" content="오지원 | Interface · Backend · AI Developer">
-<meta property="og:description" content="기업 간 데이터 연동 8년차, LLM·RAG·Agent로 업무를 바꾸는 개발자">
+<title>오지원 | Interface · Backend Developer</title>
+<meta name="description" content="기업 간 데이터 연동을 요구사항 협의부터 운영 오픈까지 책임지는 8년차 인터페이스·백엔드 개발자 오지원">
+<meta property="og:title" content="오지원 | Interface · Backend Developer">
+<meta property="og:description" content="기업 간 데이터 연동을 설계부터 운영 오픈까지, 8년차 인터페이스·백엔드 개발자">
 <meta property="og:url" content="https://ozo303.github.io">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
@@ -124,6 +124,12 @@ layout: null
 
   footer { margin:64px 0 0; padding:32px 0 48px; border-top:1px solid var(--line); color:var(--faint); font-size:.88em; }
   footer .wrap { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  /* lifecycle */
+  .flow { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:0 0 18px; font-size:.82em; }
+  .flow span { padding:3px 10px; border-radius:999px; background:var(--accent-soft); color:var(--accent); font-weight:600; }
+  .flow i { font-style:normal; color:var(--faint); }
+  .ai-note { margin-top:14px; padding:10px 14px; border-radius:10px; background:var(--bg); border:1px dashed var(--line); font-size:.9em; color:var(--sub); }
+  .ai-note b { color:var(--ink); }
 </style>
 </head>
 <body>
@@ -143,10 +149,11 @@ layout: null
   <!-- Hero -->
   <header class="hero">
     <div>
-      <span class="eyebrow">8년차 · Interface · Backend · AI</span>
-      <h1>기업 사이의 데이터를 <em>잇고</em>,<br><span class="ai">AI</span>로 일하는 방식을 바꿉니다.</h1>
-      <p class="lead">오지원입니다. B2B 구매·조달(MRO) 플랫폼에서 고객사 40여 곳의 ERP 연동을 설계·운영하고,
-        LLM·RAG·Agent를 실제 업무 시스템에 붙여 검색과 견적, 개발 운영의 속도를 높이고 있습니다.</p>
+      <span class="eyebrow">8년차 · Interface · Backend Developer</span>
+      <h1>기업과 기업 사이의 데이터가<br><em>끊기지 않고, 틀리지 않게.</em></h1>
+      <p class="lead">오지원입니다. B2B 구매·조달(MRO) 플랫폼에서 고객사 ERP와의 인터페이스를
+        <b>요구사항 협의와 설계부터 개발·테스트, 운영 오픈까지</b> 직접 맡아 왔습니다.
+        반복되는 분석과 운영 업무에는 AI 도구를 적극적으로 활용합니다.</p>
       <div class="btns">
         <a class="btn primary" href="#work">대표 프로젝트 보기</a>
         <a class="btn" href="https://github.com/ozo303">GitHub</a>
@@ -167,91 +174,58 @@ layout: null
   <section id="work">
     <div class="sec-head"><h2>대표 프로젝트</h2><span>문제 → 접근 → 결과</span></div>
 
-    <article class="case feature">
+    <article class="case">
       <div class="case-top">
-        <span class="badge ai">사내 해커톤 · AI</span>
-        <span class="when">3일 · Claude 기반</span>
+        <span class="badge">신규 연동 구축</span>
+        <span class="when">코리아이플랫폼</span>
       </div>
-      <h3>LLM · RAG 기반 MRO 상품 검색 엔진 고도화 — 유사품 순위와 최적가 추천</h3>
-      <p class="one">같은 상품도 공급사마다 품명·규격 표기가 달라 키워드 검색으로는 비교가 어려웠던 문제를,
-        임베딩 검색과 Agent를 결합해 “가장 비슷하고 가장 합리적인 가격의 상품”을 순위로 보여주는 검색으로 바꿨습니다.</p>
-
-      <div class="pipe" aria-label="검색 파이프라인">
-        <div class="step"><b>질의 이해</b><span>LLM이 자연어·약어를 품목·규격·재질로 구조화</span></div>
-        <div class="arr">→</div>
-        <div class="step"><b>청킹 · 임베딩</b><span>상품명·규격·속성 단위로 나눠 벡터화</span></div>
-        <div class="arr">→</div>
-        <div class="step"><b>하이브리드 검색</b><span>벡터 DB 유사도 + 키워드 검색</span></div>
-        <div class="arr">→</div>
-        <div class="step hl"><b>Agent 랭킹</b><span>유사도 · 단가 · 규격 일치도로 재정렬</span></div>
-        <div class="arr">→</div>
-        <div class="step"><b>RAG 설명</b><span>근거 상품을 들어 추천 이유 생성</span></div>
-      </div>
-
+      <h3>제조 대기업 고객사 SAP OData · SOAP 인터페이스 신규 구축</h3>
+      <p class="one">고객사 SAP과 MRO 플랫폼 사이의 구매 전 과정을 새로 연결했습니다. 고객사·SAP 담당자와의 협의부터 운영 오픈 후 안정화까지 직접 진행했습니다.</p>
+      <div class="flow"><span>요구사항 협의</span><i>→</i><span>인터페이스 설계</span><i>→</i><span>개발</span><i>→</i><span>단위 · 통합 테스트</span><i>→</i><span>운영 오픈</span><i>→</i><span>안정화</span></div>
       <div class="par">
-        <div>
-          <h4>Problem</h4>
-          <ul>
-            <li>“육각볼트 M8×20 SUS”와 “BOLT HEX SUS304 M8*20”처럼 같은 상품이 다른 이름으로 등록</li>
-            <li>키워드가 조금만 달라도 검색에서 빠져 대체품·최저가 비교가 어려움</li>
-            <li>견적 담당자가 유사 상품과 가격을 직접 찾아 비교</li>
-          </ul>
-        </div>
-        <div>
-          <h4>Approach</h4>
-          <ul>
-            <li><b>청킹·임베딩</b>: 상품 데이터를 품명·규격·재질·카테고리 단위로 정규화해 벡터 DB에 저장</li>
-            <li><b>파인튜닝</b>: MRO 동의어·표기 변형 쌍으로 임베딩 모델을 도메인에 맞게 조정</li>
-            <li><b>Agent</b>: 검색·가격 비교·규격 검증 도구를 호출해 유사도와 가격을 함께 고려한 점수로 순위 산출</li>
-            <li><b>RAG</b>: 실제 검색된 상품만 근거로 추천 이유를 생성해 없는 상품을 지어내지 않도록 제한</li>
-          </ul>
-        </div>
-        <div class="r">
-          <h4>Result</h4>
-          <ul>
-            <li>한 번 검색으로 <b>최적 상품 + 유사품 순위 목록</b>을 함께 제공</li>
-            <li>표기가 달라도 같은·유사 상품을 찾아 <b>가격 비교가 자동화</b></li>
-            <li>사내 <b>견적 시스템</b>에서 대체품·최적가 탐색 시간을 줄여 견적 업무 효율 향상</li>
-          </ul>
-        </div>
+        <div><h4>Problem</h4><ul>
+          <li>기준정보부터 입고까지 고객사 SAP과 MRO 사이의 데이터가 수작업으로 오감</li>
+          <li>OData · SOAP · OAuth 2.0 등 기존과 다른 연동 방식, 고객사 보안 정책(방화벽 · 인증서)</li>
+        </ul></div>
+        <div><h4>Approach</h4><ul>
+          <li>고객사·SAP 담당자와 회의로 항목 매핑, 송수신 주기, 오류 처리 기준 확정 후 설계</li>
+          <li>사원 · 부서 · 코스트센터 · 계정 · 품목 · 견적 · 발주 · 입고 배치 인터페이스 개발</li>
+          <li>SAP Integration Suite(SOAP) 전자결재 연동, 방화벽 · 인증서 · 토큰 인증 환경 구성</li>
+          <li>개발 · 운영 서버에서 고객사와 통합 테스트 진행 후 오픈</li>
+        </ul></div>
+        <div class="r"><h4>Result</h4><ul>
+          <li>견적 → 결재 → 발주 → 입고 흐름을 시스템 간 자동 연동으로 전환</li>
+          <li>운영 오픈 후 고객사와 오류 건을 함께 점검하며 안정화</li>
+        </ul></div>
       </div>
-      <div class="tags"><span>Claude (LLM)</span><span>AI Agent</span><span>RAG</span><span>Embedding</span><span>Vector DB</span><span>Fine-tuning</span><span>Chunking</span><span>Hybrid Search</span><span>Python</span></div>
+      <p class="ai-note"><b>AI 활용</b> · 기존 연동 소스 분석과 테스트 데이터 · 검증 SQL 작성에 AI 코딩 도구를 활용해 개발 · 테스트 준비 시간을 줄였습니다.</p>
+      <div class="tags"><span>Java</span><span>SAP OData</span><span>SOAP</span><span>OAuth 2.0</span><span>Oracle</span><span>Linux 배치</span></div>
     </article>
 
-    <article class="case feature">
+    <article class="case">
       <div class="case-top">
-        <span class="badge ai">AI-Native 개발 운영</span>
-        <span class="when">코리아이플랫폼 · 현재 진행</span>
+        <span class="badge">운영 · 유지보수</span>
+        <span class="when">코리아이플랫폼 · 2023.07 ~ 현재</span>
       </div>
-      <h3>AI 코딩 에이전트로 레거시 8개 시스템의 개발·운영 자동화</h3>
-      <p class="one">AI가 만든 결과를 그대로 믿지 않도록 안전장치를 먼저 만들고, 그 위에서 문서화·분석·반복 업무를 에이전트에 맡겼습니다.</p>
+      <h3>고객사 40여 곳 ERP 인터페이스 개발 · 운영</h3>
+      <p class="one">MRO 웹 포털, 스케줄 배치, REST · SOAP 수신 서버, 파일 · SFTP/S3 전송, EAI 어댑터까지 8개 연동 시스템을 맡고 있습니다.</p>
       <div class="par">
-        <div>
-          <h4>Problem</h4>
-          <ul>
-            <li>문서 없이 10년 넘게 쌓인 레거시 인터페이스 8개 시스템</li>
-            <li>로그 확인, 고객사 요청 파일 처리, 배포 같은 반복 운영 업무</li>
-          </ul>
-        </div>
-        <div>
-          <h4>Approach</h4>
-          <ul>
-            <li>Claude Code + <b>MCP</b>로 운영 DB를 <b>조회 전용</b>으로 연결하고, 쓰기 SQL을 막는 <b>가드레일 훅</b> 적용</li>
-            <li>시스템 구조·업무 흐름·DB·인터페이스 규격을 에이전트용 지식 문서로 정리</li>
-            <li>서버 로그 분석, 배포, 고객사 요청 처리, 주간 업무 정리를 <b>Skill</b>로 자동화</li>
-            <li>8개 프로젝트 SQL 인젝션·인증 우회 등 <b>보안 취약점 정적 점검</b></li>
-          </ul>
-        </div>
-        <div class="r">
-          <h4>Result</h4>
-          <ul>
-            <li>고객사 요청 파일 다운로드 → 변환 → 업로드 → 처리 완료까지 <b>무인 처리</b></li>
-            <li>신규 연동·장애 분석 때 코드 탐색 시간 단축</li>
-            <li>취약점 우선순위와 조치 계획을 문서화해 보안 개선 착수</li>
-          </ul>
-        </div>
+        <div><h4>Problem</h4><ul>
+          <li>고객사마다 다른 연동 방식(SAP · EAI · REST · SOAP · 파일)과 데이터 규격</li>
+          <li>문서가 부족한 오래된 시스템, 장애 시 원인 위치를 찾기 어려움</li>
+        </ul></div>
+        <div><h4>Approach</h4><ul>
+          <li>신규 고객사 연동 · 변경 요청을 협의부터 테스트 · 배포까지 처리</li>
+          <li>AWS KMS · SEED 암호화, 토큰 인증 등 고객사별 보안 요구 반영</li>
+          <li>시스템별 구조 · 업무 흐름 · DB · 인터페이스 규격을 문서로 정리</li>
+        </ul></div>
+        <div class="r"><h4>Result</h4><ul>
+          <li>고객사별 연동을 끊김 없이 운영하며 신규 고객사를 지속 연동</li>
+          <li>정리한 문서로 장애 분석 · 신규 개발 때 코드 탐색 시간 단축</li>
+        </ul></div>
       </div>
-      <div class="tags"><span>Claude Code</span><span>MCP</span><span>Agent Skills</span><span>Hooks · Guardrail</span><span>Python</span><span>PowerShell</span></div>
+      <p class="ai-note"><b>AI 활용</b> · 레거시 문서화와 서버 로그 분석, 고객사 요청 파일 처리 같은 반복 업무를 Claude Code로 자동화했습니다. 운영 DB는 조회 전용으로만 연결하고 쓰기 SQL은 자동으로 막아 안전하게 활용했습니다.</p>
+      <div class="tags"><span>Java</span><span>Spring MVC</span><span>MyBatis · iBatis</span><span>Axis · Axis2</span><span>EAI</span><span>SFTP · S3</span><span>Oracle</span></div>
     </article>
 
     <article class="case">
@@ -260,28 +234,48 @@ layout: null
         <span class="when">코리아이플랫폼</span>
       </div>
       <h3>I/F 통합조회 — 흩어진 인터페이스 이력을 한 화면으로</h3>
-      <p class="one">고객사별로 다른 테이블에 흩어진 송수신 이력과 오류를 한 화면에서 보는 운영자용 모니터링 화면입니다.</p>
+      <p class="one">고객사별로 다른 테이블에 흩어진 송수신 이력과 오류를 한 화면에서 보는 운영자용 모니터링 화면을 기획부터 오픈까지 진행했습니다.</p>
       <div class="par">
-        <div><h4>Problem</h4><ul><li>품목·견적·발주·입고·정산 이력을 보려면 시스템마다 따로 조회</li><li>테이블 19개 순차 조회로 응답 약 10초</li></ul></div>
-        <div><h4>Approach</h4><ul><li>고객사별 송수신 순서를 카탈로그로 정리해 단계별 최근 실적 표시</li><li>조회 키 축소 + 동시 조회로 쿼리 구조 변경</li></ul></div>
-        <div class="r"><h4>Result</h4><ul><li>응답 <b>약 10초 → 2초대</b></li><li>장애 문의 시 원인 단계 파악이 한 화면에서 가능</li></ul></div>
+        <div><h4>Problem</h4><ul><li>품목 · 견적 · 발주 · 입고 · 정산 이력을 보려면 시스템마다 따로 조회</li><li>테이블 19개 순차 조회로 응답 약 10초</li></ul></div>
+        <div><h4>Approach</h4><ul><li>운영 담당자와 필요한 정보를 정리하고, 고객사별 송수신 순서를 카탈로그로 설계</li><li>조회 키 축소 + 동시 조회로 쿼리 구조 변경</li></ul></div>
+        <div class="r"><h4>Result</h4><ul><li>응답 <b>약 10초 → 2초대</b></li><li>장애 문의 시 어느 단계에서 멈췄는지 한 화면에서 확인</li></ul></div>
       </div>
       <div class="tags"><span>Java</span><span>Spring MVC</span><span>Oracle SQL</span><span>JSP · IBSheet7</span></div>
     </article>
 
     <article class="case">
       <div class="case-top">
-        <span class="badge">신규 연동 구축</span>
-        <span class="when">코리아이플랫폼</span>
+        <span class="badge">사내 해커톤</span>
+        <span class="when">3일</span>
       </div>
-      <h3>제조 대기업 SAP OData · SOAP 인터페이스 신규 구축</h3>
-      <p class="one">고객사 SAP과 MRO 플랫폼 사이의 구매 전 과정을 새로 연결했습니다.</p>
+      <h3>MRO 상품 검색 고도화 — 유사품 순위와 최적가 추천</h3>
+      <p class="one">인터페이스 업무로 익힌 상품 · 견적 데이터를 바탕으로, 같은 상품도 공급사마다 이름 · 규격이 달라 비교가 어려운 문제를 Claude 기반 검색으로 풀었습니다.</p>
+      <div class="pipe" aria-label="검색 처리 흐름">
+        <div class="step"><b>질의 이해</b><span>LLM이 품목 · 규격 · 재질로 구조화</span></div>
+        <div class="arr">→</div>
+        <div class="step"><b>청킹 · 임베딩</b><span>상품명 · 규격 · 속성 단위 벡터화</span></div>
+        <div class="arr">→</div>
+        <div class="step"><b>하이브리드 검색</b><span>벡터 DB 유사도 + 키워드</span></div>
+        <div class="arr">→</div>
+        <div class="step"><b>Agent 순위</b><span>유사도 · 단가 · 규격 일치도</span></div>
+        <div class="arr">→</div>
+        <div class="step"><b>RAG 설명</b><span>근거 상품으로 추천 이유</span></div>
+      </div>
       <div class="par">
-        <div><h4>Problem</h4><ul><li>기준정보부터 입고까지 수작업·파일 기반으로 처리되던 구매 데이터</li></ul></div>
-        <div><h4>Approach</h4><ul><li>SAP OData로 사원·부서·코스트센터·계정·품목·견적·발주·입고 배치 연동</li><li>SAP Integration Suite(SOAP) 전자결재 연동, 방화벽·인증서·OAuth 2.0 환경 구성</li></ul></div>
-        <div class="r"><h4>Result</h4><ul><li>견적 → 발주 → 입고 흐름을 시스템 간 자동 연동</li></ul></div>
+        <div><h4>Problem</h4><ul>
+          <li>“육각볼트 M8×20 SUS”와 “BOLT HEX SUS304 M8*20”처럼 같은 상품이 다른 이름으로 등록</li>
+          <li>견적 담당자가 대체품 · 최저가를 직접 찾아 비교</li>
+        </ul></div>
+        <div><h4>Approach</h4><ul>
+          <li>상품 데이터를 정규화 · 청킹해 임베딩 후 벡터 DB에 저장, MRO 동의어로 임베딩 모델 파인튜닝</li>
+          <li>Agent가 검색 · 가격 비교 · 규격 검증을 거쳐 순위 산출, RAG로 근거 있는 추천 이유 생성</li>
+        </ul></div>
+        <div class="r"><h4>Result</h4><ul>
+          <li>한 번 검색으로 최적 상품과 유사품 순위를 함께 제공</li>
+          <li>사내 <b>견적 시스템</b>의 대체품 · 최적가 탐색 시간을 줄여 견적 업무 효율 향상</li>
+        </ul></div>
       </div>
-      <div class="tags"><span>SAP OData</span><span>SOAP</span><span>OAuth 2.0</span><span>Java Batch</span><span>Oracle</span></div>
+      <div class="tags"><span>Claude (LLM)</span><span>Agent</span><span>RAG</span><span>Embedding</span><span>Vector DB</span><span>Fine-tuning</span><span>Python</span></div>
     </article>
   </section>
 
@@ -295,10 +289,10 @@ layout: null
         <h3>코리아이플랫폼(KeP)</h3>
         <p class="role">선임 · MRO 인터페이스 개발</p>
         <ul>
-          <li>고객사 ERP와 기준정보 → 품목 → 견적 → 결재 → 발주 → 납품 → 입고 → 정산을 잇는 <b>8개 연동 시스템</b> 개발·운영</li>
-          <li>제조·화학·식품 등 고객사 40여 곳의 SAP · EAI · REST · SOAP · 파일(SFTP/S3) 연동 유지보수와 신규 구축</li>
-          <li>사내 해커톤에서 <b>LLM·RAG 기반 상품 검색·최적가 추천</b> 개발, AI 에이전트 기반 개발 운영 환경 구축</li>
-          <li>AWS KMS · SEED 암호화, 토큰 인증 등 고객사별 보안 요구사항 반영</li>
+          <li>고객사 ERP와 기준정보 → 품목 → 견적 → 결재 → 발주 → 납품 → 입고 → 정산을 잇는 <b>8개 연동 시스템</b> 개발 · 운영</li>
+          <li>신규 고객사 연동을 <b>요구사항 회의 · 설계 · 개발 · 테스트 · 운영 오픈</b>까지 직접 수행 (SAP OData · SOAP · EAI · REST · 파일)</li>
+          <li>I/F 통합조회 화면 개발로 운영 모니터링 개선 (응답 약 10초 → 2초대)</li>
+          <li>AI 코딩 도구로 문서화 · 로그 분석 · 반복 업무 자동화, 사내 해커톤에서 AI 상품 검색 개발</li>
         </ul>
       </div>
     </div>
@@ -309,8 +303,8 @@ layout: null
         <h3>㈜비엠텍시스템</h3>
         <p class="role">응용SW 개발 · API 관리 플랫폼(APIM)</p>
         <ul>
-          <li>발전사 SAP ERP의 EAI 로직을 API로 전환해 APIM에 등록 — 전환·테스트의 60%를 맡아 연장 개발 기간 단축</li>
-          <li>APIM 개발자 포털 단독 개발(API 신청·관리·테스터·고객관리), 관리자 대시보드·권한별 UI·웹소켓 구현</li>
+          <li>발전사 SAP ERP의 EAI 로직을 API로 전환해 APIM에 등록 — 전환 · 테스트의 60%를 맡아 연장 개발 기간 단축</li>
+          <li>APIM 개발자 포털 단독 개발(API 신청 · 관리 · 테스터 · 고객관리), 관리자 대시보드 · 권한별 UI · 웹소켓 구현</li>
         </ul>
       </div>
     </div>
@@ -332,11 +326,11 @@ layout: null
   <section id="skills">
     <div class="sec-head"><h2>기술</h2><span>실무에서 쓰는 것 위주</span></div>
     <div class="skills">
-      <div class="skill ai"><h4>AI · LLM</h4><p>Claude API · Claude Code, AI Agent, RAG, Embedding · Vector DB, Chunking, Fine-tuning, MCP, Prompt Engineering</p></div>
-      <div class="skill"><h4>Backend</h4><p>Java, Spring MVC, MyBatis · iBatis, Apache Tomcat, Node.js · Express, Python</p></div>
       <div class="skill"><h4>Integration</h4><p>SAP OData · SOAP · RFC(JCo), REST, Axis · Axis2, EAI, SFTP · FTP · S3, OAuth 2.0</p></div>
+      <div class="skill"><h4>Backend</h4><p>Java, Spring MVC, MyBatis · iBatis, Apache Tomcat, Node.js · Express</p></div>
       <div class="skill"><h4>Data · Infra</h4><p>Oracle, MySQL, PostgreSQL, AWS S3 · KMS, Linux, Jenkins, Docker</p></div>
       <div class="skill"><h4>Frontend</h4><p>JavaScript, TypeScript, React, Angular, JSP · jQuery, IBSheet7</p></div>
+      <div class="skill"><h4>AI 활용</h4><p>Claude · Claude Code, MCP, LLM · RAG · Agent, Embedding · Vector DB, Python</p></div>
       <div class="skill"><h4>Tools</h4><p>Git, SVN, PowerShell, Eclipse, VS Code</p></div>
     </div>
   </section>
@@ -345,7 +339,7 @@ layout: null
   <section>
     <div class="sec-head"><h2>학력 · 자격 · 기타</h2></div>
     <div class="rows">
-      <div class="row"><span><b>사내 해커톤</b> — LLM·RAG 기반 MRO 상품 검색 엔진 고도화 (3일)</span><span>코리아이플랫폼</span></div>
+      <div class="row"><span><b>사내 해커톤</b> — MRO 상품 검색 고도화 (3일)</span><span>코리아이플랫폼</span></div>
       <div class="row"><span><b>개인 프로젝트</b> — 개발자 지식 공유 커뮤니티, 2인 개발 (React · Node.js · JWT)</span><span>2022.10 ~ 2023.02</span></div>
       <div class="row"><span><b>한신대학교</b> 정보통신학과 졸업</span><span>2010.03 ~ 2017.02</span></div>
       <div class="row"><span><b>솔데스크</b> 자바 기반 사물인터넷 개발자 과정</span><span>2016.11 ~ 2017.05</span></div>
@@ -357,7 +351,7 @@ layout: null
 </main>
 
 <footer id="contact"><div class="wrap">
-  <span>© 오지원 · Interface · Backend · AI Developer</span>
+  <span>© 오지원 · Interface · Backend Developer</span>
   <span><a href="mailto:lu521ck@naver.com">lu521ck@naver.com</a> · <a href="https://github.com/ozo303">github.com/ozo303</a></span>
 </div></footer>
 
